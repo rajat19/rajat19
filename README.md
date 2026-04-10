@@ -58,10 +58,10 @@ Checkout some of my packages published on
 [![Pypi](https://img.shields.io/badge/pypi-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/user/rajatsriv/)
 
 <!-- ![Github Stats](https://github-readme-stats.vercel.app/api?username=rajat19&bg_color=30,e96443,904e95&title_color=fff&text_color=fff&show_icons=true&icon_color=fff) -->
-
+<!--
 ![Rajat's GitHub stats](https://github-readme-stats.vercel.app/api?username=rajat19&show_icons=true&border_radius=5&text_color=ffffff&hide_border=True&line_height=24&title_color=ffffff&hide_rank=True&hide=contribs&bg_color=101217&theme=dark)
 &nbsp;![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajat19&langs_count=6&exclude_repo=tumai_website,differentially_private_synthetic_data&show_icons=true&hide_border=true&layout=compact&text_color=ffffff&title_color=ffffff&bg_color=101217)
-
+-->
 
 📫 Reaching me out: 
 
